@@ -1,26 +1,17 @@
-# 💫 About Me:
-developer and AI enthusiast
+`I fix annoying things with AI.`
 
+## Tech stack
 
-## 🌐 Socials:
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@AI4Myself) 
+`Java` · `Python` · `JavaScript` · `React` · `PostgreSQL` · `FFmpeg`
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aitoolmakerofficial&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aitoolmakerofficial&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aitoolmakerofficial&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=aitoolmakerofficial&icon=0&color=0)](https://visitcount.itsvg.in)
+[![WhisperFish R — Talk to your AI agents instead of typing.](./assets/wisperfishr.svg)](https://github.com/aitoolmakerofficial/wisperfishr)
 
-  ## 💰 You can help me by Donating
-  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/shepard25) 
+[![SayClip for OBS — Name your OBS recordings by voice so you can find them later.](./assets/sayclip-plugin-for-obs.svg)](https://github.com/aitoolmakerofficial/sayclip-plugin-for-obs)
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![Local Project Radar — A visual map of what your local projects do and how they connect.](./assets/local-project-radar.svg)](https://github.com/aitoolmakerofficial/local-project-radar)
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=aitoolmakerofficial&&style=flat-square" align="center" />
-</div> 
+## Most used languages
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aitoolmakerofficial&layout=compact&theme=transparent&hide_title=true)

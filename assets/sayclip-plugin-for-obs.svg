@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="88" viewBox="0 0 410 88" role="img" aria-labelledby="title desc">
+  <title id="title">SayClip for OBS</title>
+  <desc id="desc">Name your OBS recordings by voice so you can find them later.</desc>
+  <style>
+    svg { color: #30363d; }
+    .surface { fill: #f6f8fa; stroke: #d1d5da; }
+    .description { fill: #47505a; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #e6e9ec; }
+      .surface { fill: #16191d; stroke: #41464c; }
+      .description { fill: #b9c0c7; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="409" height="87" rx="8"/>
+  <g transform="translate(16 24)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="10" y="3" width="12" height="21" rx="6"/>
+    <path d="M5 19a11 11 0 0 0 22 0M16 30v6m-6 0h12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="31" fill="currentColor" font-size="18" font-weight="bold">SayClip for OBS</text>
+    <text class="description" x="65" y="53" font-size="15">Name your OBS recordings by voice<tspan x="65" dy="19">so you can find them later.</tspan></text>
+  </g>
+</svg>

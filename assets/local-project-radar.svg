@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="88" viewBox="0 0 410 88" role="img" aria-labelledby="title desc">
+  <title id="title">Local Project Radar</title>
+  <desc id="desc">A visual map of what your local projects do and how they connect.</desc>
+  <style>
+    svg { color: #30363d; }
+    .surface { fill: #f6f8fa; stroke: #d1d5da; }
+    .description { fill: #47505a; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #e6e9ec; }
+      .surface { fill: #16191d; stroke: #41464c; }
+      .description { fill: #b9c0c7; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="409" height="87" rx="8"/>
+  <g transform="translate(16 24)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m5 25 10-15m3 0 10 15M10 27h13"/>
+    <circle cx="5" cy="28" r="4"/><circle cx="16" cy="7" r="4"/><circle cx="28" cy="28" r="4"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="31" fill="currentColor" font-size="18" font-weight="bold">Local Project Radar</text>
+    <text class="description" x="65" y="53" font-size="15">A visual map of what your local projects do<tspan x="65" dy="19">and how they connect.</tspan></text>
+  </g>
+</svg>
